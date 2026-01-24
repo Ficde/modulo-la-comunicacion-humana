@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
+<!-- saved from url=(0054)https://ficde.github.io/modulo-la-comunicacion-humana/ -->
+<html lang="es"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Espacio de Repaso - FICDE</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="./Espacio de Repaso - FICDE_files/css2" rel="stylesheet">
     <style>
         :root {
             --ficde-azul-dark: #134252;
@@ -333,11 +333,13 @@
             .tutor-bubble::after { display: none; }
         }
     </style>
-</head>
+<style id="dark-reader-style" type="text/css">@media screen {
+html {-webkit-transition : -webkit-filter 300ms linear;}
+}</style></head>
 
 <body>
     <!-- AUDIOS MP3 - Todos en la misma carpeta -->
-    <audio id="bgMusic" loop preload="auto">
+    <audio id="bgMusic" loop="" preload="auto">
         <source src="chill-study-desk-focus-concentration-lofi-451180.mp3" type="audio/mpeg">
     </audio>
 
@@ -360,7 +362,7 @@
     <div class="container">
         <header>
             <div class="logo-container">
-                <img src="logo.png" alt="FICDE" class="logo-img" onerror="this.style.display='none'; document.getElementById('altLogo').style.display='block'">
+                <img src="./Espacio de Repaso - FICDE_files/logo.png" alt="FICDE" class="logo-img" onerror="this.style.display=&#39;none&#39;; document.getElementById(&#39;altLogo&#39;).style.display=&#39;block&#39;">
                 <h2 id="altLogo" style="display:none; color:white; font-weight:800;">FICDE</h2>
             </div>
             <div class="module-tag">Módulo la Comunicación Humana</div>
@@ -368,33 +370,33 @@
 
         <div id="selectionScreen">
             <div class="welcome-card">
-                <div class="fede-avatar-large" onclick="playAudio('saludoInicial')">
-                    <img src="personaje.gif" alt="Fede">
+                <div class="fede-avatar-large" onclick="playAudio(&#39;saludoInicial&#39;)" data-sound="1">
+                    <img src="./Espacio de Repaso - FICDE_files/personaje.gif" alt="Fede">
                 </div>
                 <h1 class="welcome-title">Espacio de Repaso Interactivo</h1>
                 <p style="color: var(--texto-secundario); font-size: 1.1rem;">Donde el conocimiento se convierte en acción</p>
             </div>
 
             <div class="blocks-grid">
-                <div class="block-card" onclick="startModule('sintesis')">
+                <div class="block-card" onclick="startModule(&#39;sintesis&#39;)" data-sound="1">
                     <div class="block-icon">🧠</div>
                     <div class="block-title">Síntesis</div>
                     <div class="block-desc">Conceptos clave de comunicación no verbal, lenguaje corporal y coherencia entre mensaje verbal y corporal.</div>
                 </div>
 
-                <div class="block-card" onclick="startModule('analisis')">
+                <div class="block-card" onclick="startModule(&#39;analisis&#39;)" data-sound="1">
                     <div class="block-icon">🔍</div>
                     <div class="block-title">Análisis Crítico</div>
                     <div class="block-desc">Análisis del impacto de gestos, mirada, postura y contexto en la interpretación y credibilidad del mensaje.</div>
                 </div>
 
-                <div class="block-card" onclick="startModule('escenarios')">
+                <div class="block-card" onclick="startModule(&#39;escenarios&#39;)" data-sound="1">
                     <div class="block-icon">🎬</div>
                     <div class="block-title">Escenarios</div>
                     <div class="block-desc">Situaciones de interacción donde se observan incoherencias, tensión, distancia corporal y señales culturales.</div>
                 </div>
 
-                <div class="block-card" onclick="startModule('practica')">
+                <div class="block-card" onclick="startModule(&#39;practica&#39;)" data-sound="1">
                     <div class="block-icon">⚡</div>
                     <div class="block-title">Práctica</div>
                     <div class="block-desc">Uso consciente de mirada, postura, gestos y espacio para mejorar la comunicación interpersonal.</div>
@@ -404,8 +406,8 @@
 
         <div id="activityScreen" class="activity-screen">
             <div class="tutor-sidebar">
-                <div class="fede-avatar-large" style="width: 100px; height: 100px; border-color: var(--ficde-naranja);" onclick="replayTutorMessage()">
-                    <img src="personaje.gif" alt="Fede">
+                <div class="fede-avatar-large" style="width: 100px; height: 100px; border-color: var(--ficde-naranja);" onclick="replayTutorMessage()" data-sound="1">
+                    <img src="./Espacio de Repaso - FICDE_files/personaje.gif" alt="Fede">
                 </div>
                 <div style="flex:1;">
                     <h3 style="color:var(--ficde-naranja); margin-bottom:5px;">Tutor Fede</h3>
@@ -571,7 +573,7 @@ const modules = {
             type: 'blanks',
             badge: 'Elementos',
             title: 'Elementos básicos no verbales',
-            instruction: 'Completá las frases sobre comunicación no verbal.',
+            instruction: 'Completá las frases sobre comunicación no verbal.<br>La postura corporal transmite ______<br>La mirada influye en la ______ interpersonal<br>Los gestos refuerzan el ______ verbal',
             blanks: ['actitudes', 'relación', 'mensaje'],
             tutor: 'Pensá qué expresa el cuerpo, la mirada y los gestos.',
             explanation: 'La postura corporal transmite actitudes, la mirada influye en la relación interpersonal y los gestos refuerzan el mensaje verbal.'
@@ -719,7 +721,7 @@ const modules = {
             type: 'blanks',
             badge: 'Interpretación',
             title: 'Interpretación contextual',
-            instruction: 'Completá las frases sobre interpretación de la comunicación no verbal.',
+            instruction: 'Completá las frases sobre interpretación de la comunicación no verbal.<br>La comunicación no verbal debe interpretarse en su ______<br>Un mismo gesto puede tener distintos ______<br>El contexto evita ______ erróneas',
             blanks: ['contexto', 'significados', 'interpretaciones'],
             tutor: 'Pensá por qué no todo gesto se interpreta igual.',
             explanation: 'La comunicación no verbal debe interpretarse en su contexto, un mismo gesto puede tener distintos significados y el contexto evita interpretaciones erróneas.'
@@ -988,7 +990,7 @@ const modules = {
             type: 'blanks',
             badge: 'Coherencia',
             title: 'Coherencia comunicacional',
-            instruction: 'Completá las frases sobre coherencia comunicacional.',
+            instruction: 'Completá las frases sobre coherencia comunicacional.<br>La coherencia entre lo verbal y lo no verbal genera ______<br>La postura corporal transmite ______<br>El contacto visual favorece la ______',
             blanks: ['credibilidad', 'actitudes', 'atención'],
             tutor: 'Pensá qué aporta el cuerpo al mensaje.',
             explanation: 'La coherencia entre lo verbal y lo no verbal genera credibilidad, la postura corporal transmite actitudes y el contacto visual favorece la atención.'
@@ -1285,5 +1287,5 @@ const modules = {
             }
         }
     </script>
-</body>
-</html>
+
+</body></html>
