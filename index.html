@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
+<!-- saved from url=(0054)https://ficde.github.io/modulo-la-comunicacion-humana/ -->
+<html lang="es"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Espacio de Repaso - FICDE</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="./Espacio de Repaso - FICDE_files/css2" rel="stylesheet">
     <style>
         :root {
             --ficde-azul-dark: #134252;
@@ -333,11 +333,13 @@
             .tutor-bubble::after { display: none; }
         }
     </style>
-</head>
+<style id="dark-reader-style" type="text/css">@media screen {
+html {-webkit-transition : -webkit-filter 300ms linear;}
+}</style></head>
 
 <body>
     <!-- AUDIOS MP3 - Todos en la misma carpeta -->
-    <audio id="bgMusic" loop preload="auto">
+    <audio id="bgMusic" loop="" preload="auto">
         <source src="chill-study-desk-focus-concentration-lofi-451180.mp3" type="audio/mpeg">
     </audio>
 
@@ -360,52 +362,52 @@
     <div class="container">
         <header>
             <div class="logo-container">
-                <img src="logo.png" alt="FICDE" class="logo-img" onerror="this.style.display='none'; document.getElementById('altLogo').style.display='block'">
+                <img src="logo.png" alt="FICDE" class="logo-img" onerror="this.style.display=&#39;none&#39;; document.getElementById(&#39;altLogo&#39;).style.display=&#39;block&#39;">
                 <h2 id="altLogo" style="display:none; color:white; font-weight:800;">FICDE</h2>
             </div>
-            <div class="module-tag">Módulo el liderazgo y la gestión</div>
+            <div class="module-tag">Módulo la Comunicación Humana</div>
         </header>
 
         <div id="selectionScreen">
             <div class="welcome-card">
-                <div class="fede-avatar-large" onclick="playAudio('saludoInicial')">
-                    <img src="personaje.gif" alt="Fede">
+                <div class="fede-avatar-large" onclick="playAudio(&#39;saludoInicial&#39;)" data-sound="1">
+                    <img src="./Espacio de Repaso - FICDE_files/personaje.gif" alt="Fede">
                 </div>
                 <h1 class="welcome-title">Espacio de Repaso Interactivo</h1>
                 <p style="color: var(--texto-secundario); font-size: 1.1rem;">Donde el conocimiento se convierte en acción</p>
             </div>
 
             <div class="blocks-grid">
-                <div class="block-card" onclick="startModule('sintesis')">
+                <div class="block-card" onclick="startModule(&#39;sintesis&#39;)" data-sound="1">
                     <div class="block-icon">🧠</div>
                     <div class="block-title">Síntesis</div>
-                    <div class="block-desc">Conceptos clave de liderazgo, ideas centrales sobre liderazgo, caracteristicas del lider, gestión del tiempo.</div>
+                    <div class="block-desc">Conceptos clave de comunicación no verbal, lenguaje corporal y coherencia entre mensaje verbal y corporal.</div>
                 </div>
 
-                <div class="block-card" onclick="startModule('analisis')">
+                <div class="block-card" onclick="startModule(&#39;analisis&#39;)" data-sound="1">
                     <div class="block-icon">🔍</div>
                     <div class="block-title">Análisis Crítico</div>
-                    <div class="block-desc">Análisis del rol del líder en los grupos, prácticas del liderazgo tradicional y lider coach.</div>
+                    <div class="block-desc">Análisis del impacto de gestos, mirada, postura y contexto en la interpretación y credibilidad del mensaje.</div>
                 </div>
 
-                <div class="block-card" onclick="startModule('escenarios')">
+                <div class="block-card" onclick="startModule(&#39;escenarios&#39;)" data-sound="1">
                     <div class="block-icon">🎬</div>
                     <div class="block-title">Escenarios</div>
-                    <div class="block-desc">Situaciones de liderazgo en el equipo, tensión, situación de desorganización, dinámica cooperativa.</div>
+                    <div class="block-desc">Situaciones de interacción donde se observan incoherencias, tensión, distancia corporal y señales culturales.</div>
                 </div>
 
-                <div class="block-card" onclick="startModule('practica')">
+                <div class="block-card" onclick="startModule(&#39;practica&#39;)" data-sound="1">
                     <div class="block-icon">⚡</div>
                     <div class="block-title">Práctica</div>
-                    <div class="block-desc">Acciones prácticas del líder, Organización diaria, Cooperación práctica.</div>
+                    <div class="block-desc">Uso consciente de mirada, postura, gestos y espacio para mejorar la comunicación interpersonal.</div>
                 </div>
             </div>
         </div>
 
         <div id="activityScreen" class="activity-screen">
             <div class="tutor-sidebar">
-                <div class="fede-avatar-large" style="width: 100px; height: 100px; border-color: var(--ficde-naranja);" onclick="replayTutorMessage()">
-                    <img src="personaje.gif" alt="Fede">
+                <div class="fede-avatar-large" style="width: 100px; height: 100px; border-color: var(--ficde-naranja);" onclick="replayTutorMessage()" data-sound="1">
+                    <img src="./Espacio de Repaso - FICDE_files/personaje.gif" alt="Fede">
                 </div>
                 <div style="flex:1;">
                     <h3 style="color:var(--ficde-naranja); margin-bottom:5px;">Tutor Fede</h3>
@@ -506,148 +508,148 @@ const modules = {
     sintesis: [
         {
             type: 'text',
-            badge: 'Liderazgo',
-            title: 'El liderazgo como proceso humano',
-            instruction: 'Leé el material de estudio y reconocé las ideas centrales sobre el liderazgo.',
+            badge: 'No verbal',
+            title: 'Comunicación no verbal',
+            instruction: 'Con tus palabras: ¿qué es la comunicación no verbal y cómo se manifiesta?',
             validation: (raw) => {
                 const v = normalizar(raw);
                 let c = 0;
-                if (v.includes('liderazgo') || v.includes('objetivos')) c++;
-                if (v.includes('influencia') || v.includes('equipo')) c++;
-                if (v.includes('personas') || v.includes('cargo') || v.includes('autoridad')) c++;
+                if (v.includes('no verbal') || v.includes('sin palabras')) c++;
+                if (v.includes('gesto') || v.includes('gestos')) c++;
+                if (v.includes('postura') || v.includes('cuerpo') || v.includes('expresion facial')) c++;
                 return c >= 2;
             },
-            tutor: 'Pensá el liderazgo más allá del cargo o la autoridad formal.',
-            explanation: 'El liderazgo es un proceso de influencia que se ejerce sobre las personas para orientar sus acciones hacia objetivos compartidos. '
+            tutor: 'Pensá en todo lo que se comunica sin palabras: gestos, postura, expresión facial.',
+            explanation: 'La comunicación no verbal comprende todos los mensajes que se transmiten sin usar palabras, a través del cuerpo, los gestos, la postura y la expresión facial, influyendo en la interacción social.'
         },
         {
             type: 'text',
-            badge: 'Liderazgo moderno',
-            title: 'El líder-coach',
-            instruction: 'Leé el material de estudio y reconocé las características del líder-coach.',
+            badge: 'Lenguaje corporal',
+            title: 'El cuerpo como canal',
+            instruction: 'Explicá por qué el cuerpo es un canal constante de comunicación.',
             validation: (raw) => {
                 const v = normalizar(raw);
                 let c = 0;
-                if (v.includes('coaching')) c++;
-                if (v.includes('desarrollo') || v.includes('confianza')) c++;
-                if (v.includes('potencial') || v.includes('aprendizaje') || v.includes('herramientas')) c++;
+                if (v.includes('cuerpo')) c++;
+                if (v.includes('postura') || v.includes('movimiento')) c++;
+                if (v.includes('emocion') || v.includes('actitud') || v.includes('disposicion')) c++;
                 return c >= 2;
             },
-            tutor: 'Pensá en un líder que acompaña en lugar de imponer.',
-            explanation: 'El líder-coach es aquel que incorpora herramientas del coaching a su estilo de liderazgo.'
+            tutor: 'Pensá qué dice el cuerpo incluso cuando nadie habla.',
+            explanation: 'El cuerpo actúa como un canal constante de comunicación, expresando actitudes, emociones y disposiciones aun cuando no se emiten palabras.'
         },
         {
             type: 'checklist',
-            badge: 'Liderazgo',
-            title: 'Características del líder-coach',
-            instruction: 'Seleccioná las afirmaciones que correspondan a las características del líder-coach.',
+            badge: 'Componentes',
+            title: 'Componentes no verbales',
+            instruction: 'Seleccioná los componentes propios de la comunicación no verbal.',
             items: [
-                { text: 'Promueve el desarrollo del potencial de las personas', correct: true },
-                { text: 'Genera un clima de confianza', correct: true },
-                { text: 'Transfiere permanentemente su experiencia personal', correct: false },
-                { text: 'Favorece el aprendizaje autónomo', correct: true },
-                { text: 'Se centra solo en los errores del pasado', correct: false }
+                { text: 'Gestos', correct: true },
+                { text: 'Tono de voz', correct: true },
+                { text: 'Postura corporal', correct: true },
+                { text: 'Mirada', correct: true },
+                { text: 'Argumentos verbales', correct: false }
             ],
-            tutor: 'Pensá si el líder acompaña el proceso o da respuestas cerradas.',
-            explanation: 'El líder-coach acompaña, confía y facilita el aprendizaje, evitando imponer soluciones propias.'
+            tutor: 'Pensá en lo que acompaña o refuerza las palabras.',
+            explanation: 'La comunicación no verbal incluye gestos, postura, mirada y tono de voz, que acompañan o refuerzan el mensaje verbal.'
         },
         {
             type: 'text',
-            badge: 'Coaching',
-            title: 'El coaching como habilidad de liderazgo',
-            instruction: 'Leé el material de estudio y comprendé el rol del coaching en el liderazgo actual.',
+            badge: 'Gestos',
+            title: 'Función de los gestos',
+            instruction: 'Explicá qué función cumplen los gestos en la comunicación.',
             validation: (raw) => {
                 const v = normalizar(raw);
                 let c = 0;
-                if (v.includes('coaching') || v.includes('desempeño')) c++;
-                if (v.includes('liderazgo') || v.includes('herramienta')) c++;
-                if (v.includes('autoconocimiento') || v.includes('ideología') || v.includes('grupal') || v.includes('ayudando')) c++;
+                if (v.includes('gesto') || v.includes('gestos')) c++;
+                if (v.includes('emocion') || v.includes('actitud')) c++;
+                if (v.includes('refuerza') || v.includes('acompan') || v.includes('contradic') || v.includes('mensaje')) c++;
                 return c >= 2;
             },
-            tutor: 'Pensá el coaching como una herramienta, no como una ideología.',
-            explanation: 'El coaching aplicado al liderazgo permite mejorar el desempeño individual y grupal a partir del autoconocimiento. El líder-coach actúa como facilitador del proceso de reflexión, ayudando a que las personas descubran sus propias capacidades y áreas de mejora.'
+            tutor: 'Pensá si los gestos siempre dicen lo mismo que las palabras.',
+            explanation: 'Los gestos acompañan, refuerzan o incluso contradicen el mensaje verbal, expresando emociones y actitudes de forma directa.'
         },
         {
             type: 'blanks',
-            badge: 'Motivación',
-            title: 'Motivación y metas',
-            instruction: 'Completá las frases.<br>La motivación impulsa la ______ hacia un objetivo<br>La motivación puede tener origen interno o ______<br>El compromiso aumenta cuando las metas son ______',
-            blanks: ['conducta', 'externo', 'claras'],
-            tutor: 'Pensá qué impulsa a actuar, de dónde surge y qué ayuda a sostener el esfuerzo.',
-            explanation: 'La motivación impulsa la conducta, puede originarse interna o externamente y se fortalece cuando las metas son claras.'
+            badge: 'Elementos',
+            title: 'Elementos básicos no verbales',
+            instruction: 'Completá las frases sobre comunicación no verbal.<br>La postura corporal transmite ______<br>La mirada influye en la ______ interpersonal<br>Los gestos refuerzan el ______ verbal',
+            blanks: ['actitudes', 'relación', 'mensaje'],
+            tutor: 'Pensá qué expresa el cuerpo, la mirada y los gestos.',
+            explanation: 'La postura corporal transmite actitudes, la mirada influye en la relación interpersonal y los gestos refuerzan el mensaje verbal.'
         },
         {
             type: 'text',
-            badge: 'Clima laboral',
-            title: 'Liderazgo y clima de trabajo',
-            instruction: 'Leé el material de estudio y reconocé la relación entre liderazgo y clima laboral.',
+            badge: 'Mirada',
+            title: 'Importancia de la mirada',
+            instruction: 'Describí el rol de la mirada en la comunicación interpersonal.',
             validation: (raw) => {
                 const v = normalizar(raw);
                 return (
-                    (v.includes('clima') || v.includes('motivación')) &&
-                    (v.includes('liderazgo') || v.includes('confianza') || v.includes('positivo') || v.includes('influye'))
+                    (v.includes('mirada') || v.includes('contacto visual')) &&
+                    (v.includes('interes') || v.includes('atencion') || v.includes('vinculo') || v.includes('regula'))
                 );
             },
-            tutor: 'Pensá cómo se sienten las personas cuando el liderazgo es positivo.',
-explanation: 'El liderazgo influye directamente en el clima laboral. Un líder que escucha, comunica con claridad y reconoce el esfuerzo genera un ambiente motivador que favorece el compromiso, la cooperación y el desempeño del equipo.'
+            tutor: 'Pensá qué pasa cuando alguien evita mirar.',
+            explanation: 'La mirada regula la interacción, expresa interés o incomodidad y favorece la construcción del vínculo comunicacional.'
         },
         {
             type: 'checklist',
-            badge: 'Gestión del equipo',
-            title: 'Prácticas que favorecen un buen clima',
-            instruction: 'Seleccioná las afirmaciones que correspondan a prácticas que favorecen un buen clima grupal.',
+            badge: 'Funciones mirada',
+            title: 'Funciones del contacto visual',
+            instruction: 'Seleccioná las funciones del contacto visual en la comunicación.',
             items: [
-                { text: 'Comunicación clara', correct: true },
-                { text: 'Reconocimiento del trabajo', correct: true },
-                { text: 'Control excesivo', correct: false },
-                { text: 'Apoyo entre integrantes', correct: true },
-                { text: 'Falta de participación', correct: false }
+                { text: 'Expresar atención', correct: true },
+                { text: 'Regular turnos de habla', correct: true },
+                { text: 'Reemplazar por completo el contenido verbal', correct: false },
+                { text: 'Mostrar interés', correct: true },
+                { text: 'Generar siempre incomodidad', correct: false }
             ],
-            tutor: 'Pensá qué prácticas generan confianza y bienestar.',
-            explanation: 'La comunicación, el reconocimiento y el apoyo fortalecen el clima grupal.'
+            tutor: 'Pensá cómo se usa la mirada al conversar.',
+            explanation: 'La mirada organiza y sostiene la interacción, facilitando la atención, la regulación de turnos de habla y la expresión de interés.'
         },
         {
             type: 'text',
-            badge: 'Gestión del tiempo',
-            title: 'El tiempo como recurso',
-            instruction: 'Comprendé la importancia de la gestión del tiempo.',
+            badge: 'Proxémica',
+            title: 'Uso del espacio',
+            instruction: 'Explicá qué estudia la proxémica y cómo influye en la comunicación.',
             validation: (raw) => {
                 const v = normalizar(raw);
                 let c = 0;
-                if (v.includes('tiempo') || v.includes('prioridades') || v.includes('avanzar')) c++;
-                if (v.includes('planificación') || v.includes('objetivos') || v.includes('irremplazable') || v.includes('gestionarse')) c++;
+                if (v.includes('proxem') || v.includes('espacio') || v.includes('distancia')) c++;
+                if (v.includes('relacion') || v.includes('cercania') || v.includes('lejana') || v.includes('vinculo')) c++;
                 return c >= 2;
             },
-            tutor: 'Pensá si hacer más siempre significa avanzar mejor.',
-            explanation: 'El tiempo es un recurso limitado e irremplazable que debe gestionarse de manera consciente.'
+            tutor: 'Pensá cómo cambia el mensaje según la distancia corporal.',
+            explanation: 'La proxémica analiza cómo el uso del espacio y la distancia corporal influyen en la comunicación y en la percepción de cercanía o lejanía interpersonal.'
         },
         {
             type: 'traffic',
-            badge: 'Gestión del tiempo',
-            title: 'Uso eficaz del tiempo',
-            instruction: 'Marca las afirmaciones correctas respecto a la gestión del tiempo.',
+            badge: 'Señales',
+            title: 'Señales no verbales',
+            instruction: 'Marcá en verde las afirmaciones correctas sobre comunicación no verbal.',
             items: [
-                { text: 'Gestionar el tiempo implica hacer más tareas en menos tiempo.', color: 'red' },
-                { text: 'No todo lo urgente es necesariamente importante.', color: 'green' },
-                { text: 'Administrar el tiempo requiere definir prioridades y objetivos.', color: 'green' }
+                { text: 'La comunicación no verbal acompaña y complementa al mensaje verbal', color: 'green' },
+                { text: 'La postura corporal no transmite información', color: 'red' },
+                { text: 'La incoherencia entre lo verbal y lo no verbal genera confusión', color: 'green' }
             ],
-            tutor: 'Pensá si estar ocupado siempre significa ser productivo.',
-            explanation: 'Gestionar el tiempo implica priorizar lo importante, no solo lo urgente.'
+            tutor: 'Pensá qué mensaje prevalece cuando cuerpo y palabras no coinciden.',
+            explanation: 'La coherencia entre lo verbal y lo no verbal es clave, porque la incoherencia genera confusión y dudas sobre el mensaje.'
         },
         {
             type: 'text',
-            badge: 'Empowerment',
-            title: 'Empoderamiento y trabajo en equipo',
-            instruction: 'Reconocé el sentido del empowerment en los equipos.',
+            badge: 'Coherencia',
+            title: 'Coherencia comunicacional',
+            instruction: 'Explicá por qué la coherencia entre lo verbal y lo no verbal fortalece la comunicación.',
             validation: (raw) => {
                 const v = normalizar(raw);
                 return (
-                    (v.includes('empowerment') || v.includes('responsabilidad')) &&
-                    (v.includes('compromiso') || v.includes('equipo') || v.includes('trabajo'))
+                    (v.includes('coherencia') || v.includes('coherente')) &&
+                    (v.includes('mensaje') || v.includes('credibilidad') || v.includes('confianza'))
                 );
             },
             tutor: 'Pensá qué pasa cuando el cuerpo contradice a las palabras.',
-            explanation: 'El empowerment consiste en delegar poder y responsabilidad, permitiendo que las personas participen activamente en las decisiones y se comprometan con los resultados. Este enfoque fortalece el trabajo en equipo, la motivación y la mejora continua.'
+            explanation: 'La coherencia entre lo verbal y lo no verbal fortalece la credibilidad del mensaje y mejora la comunicación interpersonal.'
         }
     ],
 
@@ -655,147 +657,147 @@ explanation: 'El liderazgo influye directamente en el clima laboral. Un líder q
     analisis: [
         {
             type: 'text',
-            badge: 'Liderazgo',
-            title: 'Análisis del rol del líder en los grupos.',
-            instruction: 'Análisis del rol del líder en los grupos',
+            badge: 'Impacto',
+            title: 'Impacto de lo no verbal',
+            instruction: 'Analizá cómo influye la comunicación no verbal en la interpretación del mensaje.',
             validation: (raw) => {
                 const v = normalizar(raw);
                 return (
-                    (v.includes('liderazgo') || v.includes('responsabilidad')) &&
-                    (v.includes('influencia') || v.includes('grupo') || v.includes('interpretacion') || v.includes('líder') || v.includes('dinámica'))
+                    (v.includes('no verbal') || v.includes('lenguaje corporal')) &&
+                    (v.includes('impacto') || v.includes('influye') || v.includes('interpretacion') || v.includes('intencion') || v.includes('emocion'))
                 );
             },
-            tutor: 'Pensá cómo las decisiones del líder impactan en el grupo.',
-            explanation: 'El líder cumple un rol central en la dinámica del grupo, ya que sus acciones influyen en la motivación, el clima y el compromiso de los integrantes.'
+            tutor: 'Pensá qué influye más: lo que se dice o cómo se dice.',
+            explanation: 'La comunicación no verbal influye fuertemente en la interpretación del mensaje, condicionando cómo se perciben las intenciones y emociones del emisor.'
         },
         {
             type: 'text',
-            badge: 'Liderazgo moderno',
-            title: 'Análisis del enfoque líder-coach',
-            instruction: 'Reflexioná sobre el enfoque del líder-coach.',
+            badge: 'Credibilidad',
+            title: 'Coherencia y credibilidad',
+            instruction: 'Explicá qué ocurre con la credibilidad cuando el cuerpo contradice el mensaje verbal.',
             validation: (raw) => {
                 const v = normalizar(raw);
                 return (
-                    (v.includes('líder-coach') || v.includes('acompañamiento') || v.includes('desarrollo')) &&
-                    v.includes('aprendizaje') &&
-                    (v.includes('facilita') || v.includes('personas') || v.includes('proceso'))
+                    (v.includes('cuerpo') || v.includes('gesto') || v.includes('postura')) &&
+                    v.includes('contradic') &&
+                    (v.includes('credibilidad') || v.includes('desconfianza') || v.includes('confusion'))
                 );
             },
-            tutor: 'Pensá si el líder enseña o facilita el aprendizaje.',
-            explanation: 'El enfoque del líder-coach se basa en acompañar a las personas en su proceso de desarrollo.'
+            tutor: 'Pensá qué genera desconfianza al comunicar.',
+            explanation: 'Cuando el cuerpo contradice al mensaje verbal, se reduce la credibilidad y aumenta la confusión en la comunicación.'
         },
         {
             type: 'checklist',
-            badge: 'Liderazgo',
-            title: 'Prácticas del liderazgo tradicional y del líder-coach',
-            instruction: 'Seleccioná las afirmaciones que correspondan al enfoque del líder-coach.',
+            badge: 'Señales',
+            title: 'Señales que influyen',
+            instruction: 'Seleccioná las señales no verbales que influyen en la interpretación del mensaje.',
             items: [
-                { text: 'Promueve la reflexión', correct: true },
-                { text: 'Centraliza todas las decisiones', correct: false },
-                { text: 'Se apoya en la confianza', correct: true },
-                { text: 'Evita la participación del equipo', correct: false },
-                { text: 'Facilita el autoconocimiento', correct: true }
+                { text: 'Postura corporal', correct: true },
+                { text: 'Tono de voz', correct: true },
+                { text: 'Mirada', correct: true },
+                { text: 'Argumentos lógicos', correct: false },
+                { text: 'Gestos', correct: true }
             ],
-            tutor: 'Pensá si el liderazgo habilita o limita la participación.',
-            explanation: 'El líder-coach fomenta la reflexión, la confianza y el desarrollo personal.'
+            tutor: 'Pensá qué señales acompañan al mensaje.',
+            explanation: 'Postura, tono de voz, mirada y gestos son señales no verbales que influyen en cómo se interpreta el mensaje.'
         },
         {
             type: 'text',
-            badge: 'Motivación',
-            title: 'Motivación y desempeño grupal',
-            instruction: 'Analizá la relación entre motivación y desempeño.',
+            badge: 'Contexto',
+            title: 'Contexto y gestos',
+            instruction: 'Justificá por qué los gestos deben interpretarse considerando el contexto.',
             validation: (raw) => {
                 const v = normalizar(raw);
                 return (
-                    (v.includes('motivación') || v.includes('compromiso')) &&
-                    (v.includes('desempeño') || v.includes('liderazgo')) &&
-                    (v.includes('disminuye') || v.includes('esfuerzo') || v.includes('responsabilidades'))
+                    (v.includes('gesto') || v.includes('gestos')) &&
+                    (v.includes('contexto') || v.includes('situacion')) &&
+                    (v.includes('significado') || v.includes('interpreta') || v.includes('interpretacion'))
                 );
             },
-            tutor: 'Pensá qué ocurre cuando la motivación disminuye.',
-            explanation: 'La motivación influye directamente en el desempeño de los grupos. Un liderazgo que reconoce el esfuerzo, asigna responsabilidades y brinda sentido a las tareas favorece el compromiso y mejora los resultados colectivos.'
+            tutor: 'Pensá si un mismo gesto siempre significa lo mismo.',
+            explanation: 'Los gestos adquieren sentido según el contexto y la situación comunicativa, por lo que deben analizarse de forma integrada.'
         },
         {
             type: 'blanks',
-            badge: 'Gestión del tiempo',
-            title: 'Uso consciente del tiempo',
-            instruction: 'Completá las frases.<br>El tiempo es un recurso que no se puede ______<br>Gestionar el tiempo implica establecer ______<br>No todo lo urgente es ______',
-            blanks: ['recuperar', 'prioridades', 'importante'],
-            tutor: 'Pensá en el valor del tiempo y en cómo se toman decisiones diarias.',
-            explanation: 'El tiempo es irreemplazable, por eso gestionarlo implica priorizar lo importante sobre lo urgente.'
+            badge: 'Interpretación',
+            title: 'Interpretación contextual',
+            instruction: 'Completá las frases sobre interpretación de la comunicación no verbal.<br>La comunicación no verbal debe interpretarse en su ______<br>Un mismo gesto puede tener distintos ______<br>El contexto evita ______ erróneas',
+            blanks: ['contexto', 'significados', 'interpretaciones'],
+            tutor: 'Pensá por qué no todo gesto se interpreta igual.',
+            explanation: 'La comunicación no verbal debe interpretarse en su contexto, un mismo gesto puede tener distintos significados y el contexto evita interpretaciones erróneas.'
         },
         {
             type: 'text',
-            badge: 'Gestión del tiempo',
-            title: 'Análisis crítico del uso del tiempo',
-            instruction: 'Reflexioná sobre el uso cotidiano del tiempo.',
+            badge: 'Mirada',
+            title: 'Análisis del contacto visual',
+            instruction: 'Analizá cómo la mirada regula la interacción en una conversación.',
             validation: (raw) => {
                 const v = normalizar(raw);
                 return (
-                    (v.includes('tiempo') || v.includes('prioridades')) &&
-                    (v.includes('planificación') || v.includes('resultados') || v.includes('genera') || v.includes('resultados') || v.includes('objetivos'))
+                    (v.includes('mirada') || v.includes('contacto visual')) &&
+                    (v.includes('regula') || v.includes('turnos') || v.includes('interaccion') || v.includes('incomodidad') || v.includes('interes'))
                 );
             },
-            tutor: 'Pensá si estar ocupado siempre genera resultados.',
-            explanation: 'El uso del tiempo requiere una mirada crítica sobre las actividades diarias. Hacer muchas tareas no garantiza mejores resultados si estas no están alineadas con los objetivos prioritarios.'
+            tutor: 'Pensá cuándo se mira y cuándo se evita la mirada.',
+            explanation: 'La mirada regula turnos de habla, expresa interés o incomodidad y organiza la interacción social.'
         },
         {
             type: 'checklist',
-            badge: 'Gestión del tiempo',
-            title: 'Prácticas que mejoran el uso del tiempo',
-            instruction: 'Seleccioná las afirmaciones que correspondan a prácticas adecuadas de gestión del tiempo.',
+            badge: 'Efectos mirada',
+            title: 'Efectos del contacto visual',
+            instruction: 'Seleccioná los efectos del contacto visual en la comunicación.',
             items: [
-                { text: 'Definir prioridades', correct: true },
-                { text: 'Evitar toda planificación', correct: false },
-                { text: 'Hacer varias tareas al mismo tiempo', correct: false },
-                { text: 'Delegar tareas cuando es posible', correct: true },
-                { text: 'Establecer objetivos claros', correct: true }
+                { text: 'Facilita la atención', correct: true },
+                { text: 'Regula la interacción', correct: true },
+                { text: 'Elimina la necesidad del mensaje verbal', correct: false },
+                { text: 'Refuerza el vínculo', correct: true },
+                { text: 'Genera siempre incomodidad', correct: false }
             ],
-            tutor: 'Pensá qué acciones ayudan a organizar mejor el día.',
-            explanation: 'Priorizar, delegar y definir objetivos mejora el uso del tiempo.'
+            tutor: 'Pensá qué comunica la mirada en el diálogo.',
+            explanation: 'El contacto visual facilita la atención, regula la interacción y refuerza el vínculo comunicacional.'
         },
         {
             type: 'text',
-            badge: 'Empowerment',
-            title: 'Análisis del empoderamiento en los equipos',
-            instruction: 'Analizá el impacto del empowerment en los grupos.',
+            badge: 'Distancia',
+            title: 'Distancia y relación',
+            instruction: 'Explicá cómo la distancia corporal influye en la relación interpersonal.',
             validation: (raw) => {
                 const v = normalizar(raw);
                 return (
-                    (v.includes('empowerment') || v.includes('compromiso') || v.includes('mayor ')) &&
-                    (v.includes('responsabilidad') || v.includes('equipo') || v.includes('participación') || v.includes('involucrados'))
+                    (v.includes('distancia') || v.includes('espacio') || v.includes('proxemica')) &&
+                    (v.includes('relacion') || v.includes('cercania') || v.includes('respeto') || v.includes('incomodidad'))
                 );
             },
-            tutor: 'Pensá qué sucede cuando las personas asumen mayor responsabilidad.',
-            explanation: 'El empowerment fortalece el compromiso y la participación al otorgar responsabilidad y autonomía. Este enfoque favorece equipos más involucrados, creativos y orientados a la mejora continua.'
+            tutor: 'Pensá cómo cambia el vínculo según la cercanía.',
+            explanation: 'La distancia corporal comunica cercanía, respeto o incomodidad, influyendo en la relación interpersonal.'
         },
         {
             type: 'traffic',
-            badge: 'Empowerment',
-            title: 'Responsabilidad y poder en los equipos',
-            instruction: 'Marca las afirmaciones correctas respecto al empowerment.',
+            badge: 'Coherencia',
+            title: 'Coherencia e interpretación',
+            instruction: 'Marcá en verde las afirmaciones correctas sobre la comunicación no verbal.',
             items: [
-                { text: 'El empowerment implica delegar poder y responsabilidad.', color: 'green' },
-                { text: 'El empowerment elimina toda forma de liderazgo.', color: 'red' },
-                { text: 'El empowerment favorece el compromiso del equipo.', color: 'green' }
+                { text: 'La comunicación no verbal influye en la credibilidad del mensaje', color: 'green' },
+                { text: 'Los gestos deben interpretarse sin considerar el contexto', color: 'red' },
+                { text: 'La coherencia entre lo verbal y lo no verbal facilita la comprensión', color: 'green' }
             ],
-            tutor: 'Pensá si empoderar es abandonar o acompañar.',
-            explanation: 'El empowerment fortalece el compromiso al combinar autonomía con acompañamiento.'
+            tutor: 'Pensá qué señales generan confianza.',
+            explanation: 'La coherencia entre lo que se dice y lo que se expresa corporalmente mejora la comprensión y la confianza.'
         },
         {
             type: 'text',
-            badge: 'Liderazgo y valores',
-            title: 'Análisis del liderazgo ético',
-            instruction: 'Reflexioná sobre la importancia de los valores en el liderazgo.',
+            badge: 'Coherencia crítica',
+            title: 'Análisis crítico de la coherencia',
+            instruction: 'Reflexioná sobre la importancia de la coherencia comunicacional para la confianza.',
             validation: (raw) => {
                 const v = normalizar(raw);
                 return (
-                    (v.includes('valores') || v.includes('liderazgo')) &&
-                    (v.includes('ética') || v.includes('compromiso') || v.includes('decisiones '))
+                    (v.includes('coherencia') || v.includes('coherente')) &&
+                    (v.includes('credibilidad') || v.includes('confianza') || v.includes('comunicacion'))
                 );
             },
-            tutor: 'Pensá qué pasa cuando el liderazgo pierde valores.',
-            explanation: 'El liderazgo basado en valores orienta las decisiones hacia el bien común y fortalece la confianza del grupo. Sin una base ética, el liderazgo pierde legitimidad y coherencia.'
+            tutor: 'Pensá qué pasa cuando el cuerpo contradice al mensaje.',
+            explanation: 'La coherencia entre lo que se dice y lo que se expresa corporalmente fortalece la comunicación y la confianza entre las personas.'
         }
     ],
 
@@ -803,152 +805,152 @@ explanation: 'El liderazgo influye directamente en el clima laboral. Un líder q
     escenarios: [
         {
             type: 'text',
-            badge: 'Liderazgo',
-            title: 'Situación de liderazgo en el equipo',
-            instruction: 'Analizá el rol del líder y La escucha activa',
+            badge: 'Incoherencia',
+            title: 'Incoherencia comunicacional',
+            instruction: 'Describí el impacto de la incoherencia entre lo verbal y lo no verbal en una reunión de trabajo.',
             validation: (raw) => {
                 const v = normalizar(raw);
                 return (
                     v.includes('incoherencia') ||
                     (
-                        (v.includes('equipo') || v.includes('compromiso') || v.includes('escasa')) &&
-                        (v.includes('redefinir') || v.includes('integrantes') || v.includes('objetivos')) &&
-                        (v.includes('bajo') || v.includes('escuchar') || v.includes('comunes') || v.includes('expectativas'))
+                        (v.includes('dice') || v.includes('afirma') || v.includes('mensaje')) &&
+                        (v.includes('gesto') || v.includes('postura') || v.includes('mirada')) &&
+                        (v.includes('duda') || v.includes('confusion') || v.includes('sinceridad') || v.includes('credibilidad'))
                     )
                 );
             },
-            tutor: 'Pensá qué cambia cuando el líder escucha.',
-            explanation: 'La escucha activa permite fortalecer el compromiso y orientar al grupo hacia objetivos compartidos.'
+            tutor: 'Pensá qué mensaje transmite el cuerpo cuando no coincide con las palabras.',
+            explanation: 'La incoherencia entre lo verbal y lo no verbal genera dudas sobre la sinceridad del mensaje y puede provocar desconfianza en la interacción.'
         },
         {
             type: 'traffic',
-            badge: 'Liderazgo',
-            title: 'Conductas del líder en la situación',
-            instruction: 'Marca las afirmaciones correctas respecto a la conducta del líder.',
+            badge: 'Cuerpo-mensaje',
+            title: 'Cuerpo y credibilidad',
+            instruction: 'Marcá en verde las afirmaciones correctas sobre coherencia del mensaje.',
             items: [
-                { text: 'Escuchar al equipo favorece el compromiso grupal.', color: 'green' },
-                { text: 'Ignorar las opiniones mejora el desempeño.', color: 'red' },
-                { text: 'Definir objetivos compartidos fortalece al grupo.', color: 'green' }
+                { text: 'La postura corporal puede contradecir el mensaje verbal', color: 'green' },
+                { text: 'Evitar la mirada refuerza siempre la credibilidad del mensaje', color: 'red' },
+                { text: 'La incoherencia comunicacional genera confusión', color: 'green' }
             ],
-            tutor: 'Pensá qué conductas acercan al grupo.',
-            explanation: 'La escucha y los objetivos comunes fortalecen al equipo.'
+            tutor: 'Pensá qué mensaje resulta más creíble: el del cuerpo o el de las palabras.',
+            explanation: 'El cuerpo puede contradecir las palabras y cuando hay incoherencia, aumenta la confusión sobre el mensaje.'
         },
         {
             type: 'text',
-            badge: 'Motivación',
-            title: 'Análisis de la motivación en el grupo',
-            instruction: 'Reflexioná sobre la motivación.',
+            badge: 'Atención',
+            title: 'Mirada y atención',
+            instruction: 'Describí una situación donde el contacto visual expresa atención e interés.',
             validation: (raw) => {
                 const v = normalizar(raw);
                 return (
-                    (v.includes('redefinir') || v.includes('contacto visual')) &&
-                    (v.includes('objetivos') || v.includes('equipo ') || v.includes('escucha'))
+                    (v.includes('mirada') || v.includes('contacto visual')) &&
+                    (v.includes('atencion') || v.includes('interes') || v.includes('escucha'))
                 );
             },
-            tutor: 'Pensá qué impacto tiene el sentido de las tareas.',
-            explanation: 'Cuando las tareas tienen sentido, la motivación aumenta.'
+            tutor: 'Pensá qué expresa la mirada sostenida cuando alguien te escucha.',
+            explanation: 'El contacto visual sostenido y los gestos afirmativos expresan atención e interés en la interacción.'
         },
         {
             type: 'checklist',
-            badge: 'Motivación',
-            title: 'Factores presentes en la situación',
-            instruction: 'Seleccioná los factores que favorecen la motivación del grupo.',
+            badge: 'Señales mirada',
+            title: 'Señales de interés',
+            instruction: 'Seleccioná las señales no verbales que muestran interés en una conversación.',
             items: [
-                { text: 'Escucha activa', correct: true },
-                { text: 'Objetivos claros', correct: true },
-                { text: 'Participación', correct: true },
-                { text: 'Falta de reconocimiento', correct: false },
-                { text: 'Control excesivo', correct: false }
+                { text: 'Contacto visual', correct: true },
+                { text: 'Gestos afirmativos', correct: true },
+                { text: 'Postura evasiva', correct: false },
+                { text: 'Atención', correct: true },
+                { text: 'Desinterés', correct: false }
             ],
-            tutor: 'Pensá qué acciones impulsan al grupo.',
-            explanation: 'La motivación crece con participación y objetivos claros.'
+            tutor: 'Pensá qué señales muestran atención y apertura al diálogo.',
+            explanation: 'La mirada y los gestos afirmativos, junto con una postura atenta, indican interés en la interacción.'
         },
         {
             type: 'text',
-            badge: 'Gestión del tiempo',
-            title: 'Situación de desorganización',
-            instruction: 'Analizá que se ven afectados por  la falta de prioridades',
+            badge: 'Distancia',
+            title: 'Distancia e incomodidad',
+            instruction: 'Planteá una situación donde la distancia corporal exprese incomodidad.',
             validation: (raw) => {
                 const v = normalizar(raw);
                 return (
-                    (v.includes('trabaja') || v.includes('establecidos') || v.includes('plazos')) &&
-                    (v.includes('muchas') || v.includes('logra') || v.includes('horas'))
+                    (v.includes('distancia') || v.includes('lejos') || v.includes('espacio')) &&
+                    (v.includes('incomodidad') || v.includes('resguardo') || v.includes('molestia'))
                 );
             },
-            tutor: 'Pensá si el problema es la cantidad o el uso del tiempo.',
-            explanation: 'La falta de prioridades afecta los resultados.'
+            tutor: 'Pensá qué comunica mantener una distancia excesiva con alguien conocido.',
+            explanation: 'Una distancia corporal excesiva puede expresar incomodidad o necesidad de resguardo en la relación.'
         },
         {
             type: 'traffic',
-            badge: 'Gestión del tiempo',
-            title: 'Análisis de conductas',
-            instruction: 'Marca las afirmaciones correctas respecto a la gestión del tiempo.',
+            badge: 'Proxémica',
+            title: 'Distancia y vínculo',
+            instruction: 'Marcá en verde las afirmaciones correctas sobre distancia y vínculo.',
             items: [
-                { text: 'Trabajar más horas garantiza mejores resultados.', color: 'red' },
-                { text: 'Definir prioridades mejora la eficiencia.', color: 'green' },
-                { text: 'No todo lo urgente es importante.', color: 'green' }
+                { text: 'La distancia corporal comunica información relacional', color: 'green' },
+                { text: 'La proxémica no influye en la comunicación', color: 'red' },
+                { text: 'La distancia puede indicar incomodidad', color: 'green' }
             ],
-            tutor: 'Pensá en qué enfocás tu energía.',
-            explanation: 'Priorizar mejora el uso del tiempo.'
+            tutor: 'Pensá cómo cambia el mensaje según la cercanía.',
+            explanation: 'La distancia corporal también comunica y puede indicar cercanía, respeto o incomodidad.'
         },
         {
             type: 'text',
-            badge: 'Empowerment',
-            title: 'Situación de delegación',
-            instruction: 'Analizá el enfoque del líder.',
+            badge: 'Gestos',
+            title: 'Gestos e inseguridad',
+            instruction: 'Describí una situación donde los gestos reflejen tensión o inseguridad.',
             validation: (raw) => {
                 const v = normalizar(raw);
                 return (
-                    (v.includes('líder') || v.includes('decisiones')) &&
-                    (v.includes('delega') || v.includes('responsabilidades') || v.includes('equipo') || v.includes('confía'))
+                    (v.includes('gesto') || v.includes('gestos')) &&
+                    (v.includes('tension') || v.includes('nervios') || v.includes('inseguridad') || v.includes('inquietud'))
                 );
             },
-            tutor: 'Pensá qué ocurre cuando se confía en el equipo.',
-            explanation: 'La delegación fortalece el compromiso.'
+            tutor: 'Pensá qué indican los movimientos repetidos del cuerpo.',
+            explanation: 'Los gestos repetidos pueden reflejar tensión, inquietud o inseguridad en una situación comunicativa.'
         },
         {
             type: 'checklist',
-            badge: 'Empowerment',
-            title: 'Efectos en el equipo',
-            instruction: 'Seleccioná las afirmaciones que reflejan efectos del empowerment.',
+            badge: 'Tensión',
+            title: 'Señales de tensión',
+            instruction: 'Seleccioná las señales no verbales que expresan tensión.',
             items: [
-                { text: 'Mayor compromiso', correct: true },
-                { text: 'Pasividad del equipo', correct: false },
+                { text: 'Tensión corporal', correct: true },
+                { text: 'Seguridad', correct: false },
                 { text: 'Inquietud', correct: true },
-                { text: 'Desinterés', correct: false },
-                { text: 'Responsabilidad', correct: true }
+                { text: 'Relajación', correct: false },
+                { text: 'Nerviosismo', correct: true }
             ],
-            tutor: 'Pensá qué cambia cuando hay autonomía.',
-            explanation: 'El empowerment aumenta compromiso y responsabilidad.'
+            tutor: 'Pensá qué indican los movimientos repetidos o inquietos.',
+            explanation: 'Tensión corporal, inquietud y nerviosismo son señales no verbales que expresan tensión.'
         },
         {
             type: 'text',
-            badge: 'Trabajo en equipo',
-            title: 'Situación de cooperación',
-            instruction: 'Analizá la dinámica grupal.',
+            badge: 'Cultura',
+            title: 'Contexto cultural',
+            instruction: 'Explicá cómo el contexto cultural puede cambiar el significado de una señal no verbal.',
             validation: (raw) => {
                 const v = normalizar(raw);
                 return (
-                    (v.includes('acciones') || v.includes('colabora')) &&
-                    (v.includes('alcanzar') || v.includes('objetivo ') || v.includes('lograr')) &&
-                    (v.includes('juntos') || v.includes('coordina') || v.includes('cooperación'))
+                    (v.includes('cultura') || v.includes('cultural')) &&
+                    (v.includes('contexto') || v.includes('significado') || v.includes('interpretacion')) &&
+                    (v.includes('gesto') || v.includes('mirada') || v.includes('no verbal'))
                 );
             },
-            tutor: 'Pensá qué permite lograr más juntos.',
-            explanation: 'La cooperación potencia los resultados grupales.'
+            tutor: 'Pensá si todas las señales significan lo mismo en todas las culturas.',
+            explanation: 'El contexto cultural modifica la interpretación de las señales no verbales, por lo que un mismo gesto no significa lo mismo en todas partes.'
         },
         {
             type: 'traffic',
-            badge: 'Trabajo en equipo',
-            title: 'Dinámica cooperativa',
-            instruction: 'Marca las afirmaciones correctas respecto al trabajo en equipo.',
+            badge: 'Contexto',
+            title: 'Contexto e interpretación',
+            instruction: 'Marcá en verde las afirmaciones correctas sobre contexto e interpretación.',
             items: [
-                { text: 'La cooperación mejora el logro de objetivos.', color: 'green' },
-                { text: 'El trabajo en equipo elimina responsabilidades individuales.', color: 'red' },
-                { text: 'La coordinación favorece la sinergia.', color: 'green' }
+                { text: 'El contexto cultural influye en la comunicación no verbal', color: 'green' },
+                { text: 'Los gestos tienen un significado universal fijo', color: 'red' },
+                { text: 'Interpretar sin contexto puede generar errores', color: 'green' }
             ],
-            tutor: 'Pensá qué se logra trabajando juntos.',
-            explanation: 'La cooperación genera mejores resultados'
+            tutor: 'Pensá si todas las señales significan lo mismo.',
+            explanation: 'El contexto guía la interpretación de la comunicación no verbal y evita errores al asignar significados.'
         }
     ],
 
@@ -956,145 +958,144 @@ explanation: 'El liderazgo influye directamente en el clima laboral. Un líder q
     practica: [
         {
             type: 'checklist',
-            badge: 'Liderazgo',
-            title: 'Acciones prácticas del líder',
-            instruction: 'Seleccioná las acciones propias de un liderazgo efectivo.',
+            badge: 'Conductas',
+            title: 'Mejorar la comunicación no verbal',
+            instruction: 'Seleccioná las conductas que favorecen una comunicación no verbal efectiva.',
             items: [
-                { text: 'Comunicación clara', correct: true },
-                { text: 'Reconocimiento del esfuerzo', correct: true },
-                { text: 'Escucha activa', correct: true },
-                { text: 'Desinterés por el equipo', correct: false },
-                { text: 'Imposición constante', correct: false }
+                { text: 'Mantener contacto visual adecuado', correct: true },
+                { text: 'Postura corporal abierta', correct: true },
+                { text: 'Gestos coherentes con el mensaje', correct: true },
+                { text: 'Evitar toda expresión facial', correct: false },
+                { text: 'Postura rígida y cerrada', correct: false }
             ],
-            tutor: 'Pensá qué acciones fortalecen el vínculo con el equipo.',
-            explanation: 'La escucha, la comunicación y el reconocimiento fortalecen el liderazgo.'
+            tutor: 'Pensá qué conductas facilitan el intercambio.',
+            explanation: 'La apertura corporal, el contacto visual adecuado y los gestos coherentes facilitan una comunicación no verbal efectiva.'
         },
         {
             type: 'text',
-            badge: 'Motivación',
-            title: 'Aplicación práctica de la motivación',
-            instruction: 'Reconocé cómo se motiva a un equipo.',
+            badge: 'Aplicación',
+            title: 'Aplicar el lenguaje corporal',
+            instruction: 'Explicá cómo aplicar el lenguaje corporal para generar coherencia comunicacional.',
             validation: (raw) => {
                 const v = normalizar(raw);
                 return (
-                    (v.includes('motivación') || v.includes('pena') || v.includes('participación') || v.includes('tareas')) &&
-                    (v.includes('sentido') || v.includes('aumenta') || v.includes('promueve') || v.includes('compromiso'))
+                    (v.includes('lenguaje corporal') || v.includes('cuerpo') || v.includes('gestos') || v.includes('postura')) &&
+                    (v.includes('coherencia') || v.includes('acompan') || v.includes('reforzar') || v.includes('mensaje'))
                 );
             },
-            tutor: 'Pensá qué hace que una tarea valga la pena.',
-            explanation: 'La motivación aumenta cuando las tareas tienen sentido, se reconocen los esfuerzos y se promueve la participación.'
+            tutor: 'Pensá cómo acompañar el mensaje con el cuerpo.',
+            explanation: 'Aplicar el lenguaje corporal implica cuidar postura, gestos y mirada para que acompañen el mensaje verbal y generen coherencia comunicacional.'
         },
         {
             type: 'blanks',
-            badge: 'Gestión del equipo',
-            title: 'Compromiso grupal',
-            instruction: 'Completá las frases.<br>El compromiso aumenta cuando se asignan ______<br>La participación se fortalece con ______ clara<br>La confianza se construye con ______',
-            blanks: ['responsabilidades', 'comunicación', 'coherencia'],
-            tutor: 'Pensá en qué condiciones te sentís más involucrado.',
-            explanation: 'Responsabilidades, comunicación y coherencia fortalecen el compromiso.'
+            badge: 'Coherencia',
+            title: 'Coherencia comunicacional',
+            instruction: 'Completá las frases sobre coherencia comunicacional.<br>La coherencia entre lo verbal y lo no verbal genera ______<br>La postura corporal transmite ______<br>El contacto visual favorece la ______',
+            blanks: ['credibilidad', 'actitudes', 'atención'],
+            tutor: 'Pensá qué aporta el cuerpo al mensaje.',
+            explanation: 'La coherencia entre lo verbal y lo no verbal genera credibilidad, la postura corporal transmite actitudes y el contacto visual favorece la atención.'
         },
         {
             type: 'traffic',
-            badge: 'Motivación',
-            title: 'Prácticas motivadoras',
-            instruction: 'Marca las afirmaciones correctas respecto a la motivación grupal.',
+            badge: 'Coherencia corporal',
+            title: 'Coherencia del cuerpo',
+            instruction: 'Marcá en verde las afirmaciones correctas sobre coherencia corporal.',
             items: [
-                { text: 'Asignar responsabilidades favorece la motivación.', color: 'green' },
-                { text: 'Reconocer el esfuerzo mejora el compromiso.', color: 'green' },
-                { text: 'Ignorar los aportes del equipo motiva.', color: 'red' }
+                { text: 'La coherencia entre gestos y palabras mejora la comunicación', color: 'green' },
+                { text: 'La postura corporal no influye en el mensaje', color: 'red' },
+                { text: 'La incoherencia corporal puede generar desconfianza', color: 'green' }
             ],
-            tutor: 'Pensá qué acciones impulsan a participar.',
-            explanation: 'La motivación crece con responsabilidad y reconocimiento.'
+            tutor: 'Pensá qué mensaje resulta más creíble.',
+            explanation: 'La coherencia corporal fortalece el mensaje, mientras que la incoherencia puede generar desconfianza.'
         },
         {
             type: 'text',
-            badge: 'Gestión del tiempo',
-            title: 'Organización diaria',
-            instruction: 'Analiza que implica organizar el tiempo.',
+            badge: 'Mirada',
+            title: 'Uso consciente de la mirada',
+            instruction: 'Describí cómo usar de forma consciente la mirada en una interacción.',
             validation: (raw) => {
                 const v = normalizar(raw);
                 return (
-                    (v.includes('tiempo') || v.includes('importante')) &&
-                    (v.includes('planificación') || v.includes('Organizar') || v.includes('tareas') || v.includes('prioridades'))
+                    (v.includes('mirada') || v.includes('contacto visual')) &&
+                    (v.includes('atencion') || v.includes('vinculo') || v.includes('regular') || v.includes('interaccion'))
                 );
             },
-            tutor: 'Pensá si todo lo que hacés es igual de importante.',
-            explanation: 'Organizar el tiempo implica priorizar tareas alineadas con los objetivos y evitar la sobrecarga innecesaria.'
+            tutor: 'Pensá cuándo mirar y cuándo apartar la mirada.',
+            explanation: 'Usar la mirada de forma consciente permite expresar atención, regular la interacción y fortalecer el vínculo comunicacional.'
         },
         {
             type: 'checklist',
-            badge: 'Gestión del tiempo',
-            title: 'Buenas prácticas',
-            instruction: 'Seleccioná las prácticas que mejoran la gestión del tiempo.',
+            badge: 'Mirada',
+            title: 'Buen uso del contacto visual',
+            instruction: 'Seleccioná las prácticas adecuadas de contacto visual.',
             items: [
-                { text: 'Definir prioridades', correct: true },
-                { text: 'Postergar decisiones', correct: false },
-                { text: 'Delegar tareas', correct: true },
-                { text: 'Hacer todo al mismo tiempo', correct: false },
-                { text: 'Planificar actividades', correct: true }
+                { text: 'Mantener contacto visual equilibrado', correct: true },
+                { text: 'Evitar siempre la mirada', correct: false },
+                { text: 'Acompañar con gestos faciales', correct: true },
+                { text: 'Mirar fijamente sin pausa', correct: false },
+                { text: 'Ajustar la mirada al contexto', correct: true }
             ],
-            tutor: 'Pensá qué prácticas te ayudan a organizarte mejor.',
-            explanation: 'Priorizar, delegar y planificar mejora el uso del tiempo.'
+            tutor: 'Pensá en la mirada como regulador del diálogo.',
+            explanation: 'El contacto visual equilibrado, acompañado de gestos faciales y ajustado al contexto, favorece la interacción.'
         },
         {
             type: 'text',
-            badge: 'Empowerment',
-            title: 'Aplicación del empoderamiento',
-            instruction: 'Analizá el impacto del empowerment.',
+            badge: 'Proxémica',
+            title: 'Aplicar la distancia corporal',
+            instruction: 'Explicá cómo aplicar criterios de distancia corporal en diferentes contextos.',
             validation: (raw) => {
                 const v = normalizar(raw);
                 return (
-                    (v.includes('empowerment') || v.includes('autonomía') || v.includes('responsabilidad')) &&
-                    (v.includes('confiás') || v.includes('promueve') || v.includes('fortaleciendo') || v.includes('compromiso'))
+                    (v.includes('proxemica') || v.includes('distancia') || v.includes('espacio')) &&
+                    (v.includes('contexto') || v.includes('relacion') || v.includes('vinculo') || v.includes('situacion'))
                 );
             },
-            tutor: 'Pensá qué pasa cuando confiás en el equipo.',
-            explanation: 'El empowerment promueve la autonomía y la responsabilidad, fortaleciendo el compromiso del equipo.'
+            tutor: 'Pensá cómo influye la cercanía en cada situación.',
+            explanation: 'Aplicar la proxémica implica respetar distancias adecuadas según el vínculo, el contexto y la situación comunicativa.'
         },
         {
             type: 'traffic',
-            badge: 'Empowerment',
-            title: 'Autonomía y responsabilidad',
-            instruction: 'Marca las afirmaciones correctas respecto al empowerment.',
+            badge: 'Distancia',
+            title: 'Uso del espacio',
+            instruction: 'Marcá en verde las afirmaciones correctas sobre el uso del espacio.',
             items: [
-                { text: 'El empowerment implica confiar y delegar.', color: 'green' },
-                { text: 'El empowerment implica confiar y delegar.', color: 'red' },
-                { text: 'La autonomía favorece el compromiso.', color: 'green' }
+                { text: 'La distancia corporal comunica información relacional', color: 'green' },
+                { text: 'La proximidad excesiva siempre mejora la comunicación', color: 'red' },
+                { text: 'La distancia debe adaptarse al contexto y la relación', color: 'green' }
             ],
-            tutor: 'Pensá si empoderar es acompañar.',
-            explanation: 'Empoderar fortalece la participación y el compromiso.'
+            tutor: 'Pensá qué comunica la cercanía.',
+            explanation: 'La distancia corporal comunica y debe adaptarse al contexto y a la relación entre las personas.'
         },
         {
             type: 'text',
-            badge: 'Trabajo en equipo',
-            title: 'Cooperación práctica',
-            instruction: 'Reconocé la importancia de la cooperación.',
+            badge: 'Integración',
+            title: 'Integrar señales no verbales',
+            instruction: 'Explicá por qué es importante integrar distintas señales no verbales al interpretar un mensaje.',
             validation: (raw) => {
                 const v = normalizar(raw);
                 return (
-                    (v.includes('equipo') || v.includes('objetivos') || v.includes('esfuerzos')) &&
-                    (v.includes('cooperación') || v.includes('trabajando') || v.includes('alcanzar')) &&
-                    (v.includes('permite') || v.includes('juntos') || v.includes('eficacia'))
+                    (v.includes('integrar') || v.includes('integracion') || v.includes('conjunto')) &&
+                    (v.includes('postura') || v.includes('gestos') || v.includes('mirada')) &&
+                    (v.includes('coherencia') || v.includes('interpretacion') || v.includes('mensaje'))
                 );
             },
-            tutor: 'Pensá qué se logra trabajando juntos.',
-            explanation: 'La cooperación permite coordinar esfuerzos y alcanzar objetivos comunes con mayor eficacia.'
+            tutor: 'Pensá si una sola señal alcanza para interpretar bien.',
+            explanation: 'La comunicación no verbal debe interpretarse de forma integrada, considerando postura, gestos, mirada y contexto.'
         },
         {
             type: 'checklist',
-            badge: 'Trabajo en equipo',
-            title: 'Acciones cooperativas',
-            instruction: 'Seleccioná las acciones que favorecen el trabajo en equipo.',
+            badge: 'Interpretación',
+            title: 'Interpretación adecuada',
+            instruction: 'Seleccioná las prácticas que favorecen una correcta interpretación de la comunicación no verbal.',
             items: [
-                { text: 'Apoyo entre integrantes', correct: true },
-                { text: 'Competencia interna constante', correct: false },
-                { text: 'Comunicación clara', correct: true },
-                { text: 'Objetivos compartidos', correct: true },
-
-                { text: 'Aislamiento del grupo', correct: false }
+                { text: 'Analizar el contexto', correct: true },
+                { text: 'Considerar una sola señal aislada', correct: false },
+                { text: 'Observar coherencia corporal', correct: true },
+                { text: 'Tener en cuenta la cultura', correct: true },
+                { text: 'Ignorar el entorno', correct: false }
             ],
-            tutor: 'Pensá qué acciones unen al grupo.',
-            explanation: 'La comunicación, el apoyo y los objetivos comunes fortalecen el equipo.'
+            tutor: 'Pensá qué ayuda a interpretar mejor las señales no verbales.',
+            explanation: 'El contexto, la coherencia corporal y la cultura guían una interpretación adecuada de la comunicación no verbal.'
         }
     ]
 };
@@ -1286,5 +1287,5 @@ explanation: 'El liderazgo influye directamente en el clima laboral. Un líder q
             }
         }
     </script>
-</body>
-</html>
+
+</body></html>
