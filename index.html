@@ -574,7 +574,7 @@ const modules = {
             badge: 'Elementos',
             title: 'Elementos básicos no verbales',
             instruction: 'Completá las frases sobre comunicación no verbal.<br>La postura corporal transmite ______<br>La mirada influye en la ______ interpersonal<br>Los gestos refuerzan el ______ verbal',
-            blanks: ['actitudes', 'relación', 'mensaje'],
+            blanks: ['actitudes', 'relaci', 'mensaje'],
             tutor: 'Pensá qué expresa el cuerpo, la mirada y los gestos.',
             explanation: 'La postura corporal transmite actitudes, la mirada influye en la relación interpersonal y los gestos refuerzan el mensaje verbal.'
         },
@@ -644,8 +644,8 @@ const modules = {
             validation: (raw) => {
                 const v = normalizar(raw);
                 return (
-                    (v.includes('coherencia') || v.includes('coherente')) &&
-                    (v.includes('mensaje') || v.includes('credibilidad') || v.includes('confianza'))
+                    (v.includes('coherencia') || v.includes('verb')) &&
+                    (v.includes('mensaje') || v.includes('credibilidad') || v.includes('fortalec'))
                 );
             },
             tutor: 'Pensá qué pasa cuando el cuerpo contradice a las palabras.',
@@ -663,8 +663,8 @@ const modules = {
             validation: (raw) => {
                 const v = normalizar(raw);
                 return (
-                    (v.includes('no verbal') || v.includes('lenguaje corporal')) &&
-                    (v.includes('impacto') || v.includes('influye') || v.includes('interpretacion') || v.includes('intencion') || v.includes('emocion'))
+                    (v.includes('no verbal') || v.includes('lenguaje')) &&
+                    (v.includes('impacto') || v.includes('influye') || v.includes('interpretaci') || v.includes('intencion') || v.includes('emocio'))
                 );
             },
             tutor: 'Pensá qué influye más: lo que se dice o cómo se dice.',
@@ -678,9 +678,9 @@ const modules = {
             validation: (raw) => {
                 const v = normalizar(raw);
                 return (
-                    (v.includes('cuerpo') || v.includes('gesto') || v.includes('postura')) &&
+                    (v.includes('cuerpo') || v.includes('mensaj') || v.includes('mensaj')) &&
                     v.includes('contradic') &&
-                    (v.includes('credibilidad') || v.includes('desconfianza') || v.includes('confusion'))
+                    (v.includes('credibilidad') || v.includes('desconfianz') || v.includes('confusion'))
                 );
             },
             tutor: 'Pensá qué genera desconfianza al comunicar.',
@@ -709,9 +709,9 @@ const modules = {
             validation: (raw) => {
                 const v = normalizar(raw);
                 return (
-                    (v.includes('gesto') || v.includes('gestos')) &&
-                    (v.includes('contexto') || v.includes('situacion')) &&
-                    (v.includes('significado') || v.includes('interpreta') || v.includes('interpretacion'))
+                    (v.includes('gest') || v.includes('sent')) &&
+                    (v.includes('context') || v.includes('situacion')) &&
+                    (v.includes('significa') || v.includes('inte') || v.includes('comunica'))
                 );
             },
             tutor: 'Pensá si un mismo gesto siempre significa lo mismo.',
@@ -722,7 +722,7 @@ const modules = {
             badge: 'Interpretación',
             title: 'Interpretación contextual',
             instruction: 'Completá las frases sobre interpretación de la comunicación no verbal.<br>La comunicación no verbal debe interpretarse en su ______<br>Un mismo gesto puede tener distintos ______<br>El contexto evita ______ erróneas',
-            blanks: ['contexto', 'significados', 'interpretaciones'],
+            blanks: ['context', 'significad', 'interpretacio'],
             tutor: 'Pensá por qué no todo gesto se interpreta igual.',
             explanation: 'La comunicación no verbal debe interpretarse en su contexto, un mismo gesto puede tener distintos significados y el contexto evita interpretaciones erróneas.'
         },
@@ -764,7 +764,7 @@ const modules = {
             validation: (raw) => {
                 const v = normalizar(raw);
                 return (
-                    (v.includes('distancia') || v.includes('espacio') || v.includes('proxemica')) &&
+                    (v.includes('distancia') || v.includes('corporal') || v.includes('influye')) &&
                     (v.includes('relacion') || v.includes('cercania') || v.includes('respeto') || v.includes('incomodidad'))
                 );
             },
@@ -792,8 +792,8 @@ const modules = {
             validation: (raw) => {
                 const v = normalizar(raw);
                 return (
-                    (v.includes('coherencia') || v.includes('coherente')) &&
-                    (v.includes('credibilidad') || v.includes('confianza') || v.includes('comunicacion'))
+                    (v.includes('coherencia') || v.includes('expres')) &&
+                    (v.includes('corpo') || v.includes('confianza') || v.includes('comunicacion'))
                 );
             },
             tutor: 'Pensá qué pasa cuando el cuerpo contradice al mensaje.',
@@ -813,9 +813,9 @@ const modules = {
                 return (
                     v.includes('incoherencia') ||
                     (
-                        (v.includes('dice') || v.includes('afirma') || v.includes('mensaje')) &&
-                        (v.includes('gesto') || v.includes('postura') || v.includes('mirada')) &&
-                        (v.includes('duda') || v.includes('confusion') || v.includes('sinceridad') || v.includes('credibilidad'))
+                        (v.includes('dice') || v.includes('desconfianz') || v.includes('mensaje')) &&
+                        (v.includes('interacc') || v.includes('dud') || v.includes('mensaj')) &&
+                        (v.includes('verb') || v.includes('incohere') || v.includes('sinceridad') || v.includes('credibilidad'))
                     )
                 );
             },
@@ -843,8 +843,8 @@ const modules = {
             validation: (raw) => {
                 const v = normalizar(raw);
                 return (
-                    (v.includes('mirada') || v.includes('contacto visual')) &&
-                    (v.includes('atencion') || v.includes('interes') || v.includes('escucha'))
+                    (v.includes('gest') || v.includes('contacto visual')) &&
+                    (v.includes('atencion') || v.includes('interes') || v.includes('interacc'))
                 );
             },
             tutor: 'Pensá qué expresa la mirada sostenida cuando alguien te escucha.',
@@ -873,8 +873,8 @@ const modules = {
             validation: (raw) => {
                 const v = normalizar(raw);
                 return (
-                    (v.includes('distancia') || v.includes('lejos') || v.includes('espacio')) &&
-                    (v.includes('incomodidad') || v.includes('resguardo') || v.includes('molestia'))
+                    (v.includes('distancia') || v.includes('excesiv') || v.includes('corpo')) &&
+                    (v.includes('incomodidad') || v.includes('resguardo') || v.includes('necesid'))
                 );
             },
             tutor: 'Pensá qué comunica mantener una distancia excesiva con alguien conocido.',
@@ -901,8 +901,8 @@ const modules = {
             validation: (raw) => {
                 const v = normalizar(raw);
                 return (
-                    (v.includes('gesto') || v.includes('gestos')) &&
-                    (v.includes('tension') || v.includes('nervios') || v.includes('inseguridad') || v.includes('inquietud'))
+                    (v.includes('gesto') || v.includes('repet')) &&
+                    (v.includes('tension') || v.includes('comunica') || v.includes('inseguridad') || v.includes('inquietud'))
                 );
             },
             tutor: 'Pensá qué indican los movimientos repetidos del cuerpo.',
@@ -932,8 +932,8 @@ const modules = {
                 const v = normalizar(raw);
                 return (
                     (v.includes('cultura') || v.includes('cultural')) &&
-                    (v.includes('contexto') || v.includes('significado') || v.includes('interpretacion')) &&
-                    (v.includes('gesto') || v.includes('mirada') || v.includes('no verbal'))
+                    (v.includes('contexto') || v.includes('signific') || v.includes('interpretacion')) &&
+                    (v.includes('part') || v.includes('mism') || v.includes('no verbal'))
                 );
             },
             tutor: 'Pensá si todas las señales significan lo mismo en todas las culturas.',
@@ -980,7 +980,7 @@ const modules = {
                 const v = normalizar(raw);
                 return (
                     (v.includes('lenguaje corporal') || v.includes('cuerpo') || v.includes('gestos') || v.includes('postura')) &&
-                    (v.includes('coherencia') || v.includes('acompan') || v.includes('reforzar') || v.includes('mensaje'))
+                    (v.includes('coherencia') || v.includes('acompan') || v.includes('gene') || v.includes('mensaje'))
                 );
             },
             tutor: 'Pensá cómo acompañar el mensaje con el cuerpo.',
@@ -991,7 +991,7 @@ const modules = {
             badge: 'Coherencia',
             title: 'Coherencia comunicacional',
             instruction: 'Completá las frases sobre coherencia comunicacional.<br>La coherencia entre lo verbal y lo no verbal genera ______<br>La postura corporal transmite ______<br>El contacto visual favorece la ______',
-            blanks: ['credibilidad', 'actitudes', 'atención'],
+            blanks: ['credibilidad', 'actitudes', 'atencion'],
             tutor: 'Pensá qué aporta el cuerpo al mensaje.',
             explanation: 'La coherencia entre lo verbal y lo no verbal genera credibilidad, la postura corporal transmite actitudes y el contacto visual favorece la atención.'
         },
@@ -1016,7 +1016,7 @@ const modules = {
             validation: (raw) => {
                 const v = normalizar(raw);
                 return (
-                    (v.includes('mirada') || v.includes('contacto visual')) &&
+                    (v.includes('mirada') || v.includes('consciente')) &&
                     (v.includes('atencion') || v.includes('vinculo') || v.includes('regular') || v.includes('interaccion'))
                 );
             },
@@ -1074,9 +1074,9 @@ const modules = {
             validation: (raw) => {
                 const v = normalizar(raw);
                 return (
-                    (v.includes('integrar') || v.includes('integracion') || v.includes('conjunto')) &&
+                    (v.includes('integra') || v.includes('integracion') || v.includes('conjunt')) &&
                     (v.includes('postura') || v.includes('gestos') || v.includes('mirada')) &&
-                    (v.includes('coherencia') || v.includes('interpretacion') || v.includes('mensaje'))
+                    (v.includes('comuni') || v.includes('interpreta') || v.includes('mensaje'))
                 );
             },
             tutor: 'Pensá si una sola señal alcanza para interpretar bien.',
